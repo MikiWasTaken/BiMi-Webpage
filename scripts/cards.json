@@ -1,0 +1,50 @@
+{
+    "cards": [
+        {
+            "image": "realistic_eye_drawing2.jpeg",
+            "title": "The Ultimate Pencil Drawing Course", 
+            "description": "The foundation and techniques for creating realistic drawings with pencil.",
+            "link": "https://www.udemy.com/course/the-ultimate-drawing-course-beginner-to-advanced/",
+            "lessons": 29
+        },
+        {
+            "image": "art_of_wei.png",
+            "title": "Art of Wei - Drawing Lessons for Beginners", 
+            "description": "The best you can get at the reasonable price of zero dollars!",
+            "link": "https://www.youtube.com/watch?v=mzzvCGfKZR8&list=PLhnHFsOn0cgdjNrlX4qeytqAUIhRqKbAI",
+            "lessons": 45
+        },
+
+        {
+            "image": "colored_pencil_drawing.jpeg",
+            "title": "The Colored Pencil Drawing Course", 
+            "description": "Dive into the beautiful world of colors and their power of expression.",
+            "link": "https://www.udemy.com/course/the-ultimate-colored-pencil-drawing-course/",
+            "lessons": 25
+        },
+
+        {
+            "image": "bob_ross.webp",
+            "title": "Bob Ross introducing the joy of painting", 
+            "description": "Whether you want to learn how to paint or just relax, Bob Ross is here for you.",
+            "link": "https://www.youtube.com/watch?v=mT0RNrTDHkI&list=PLXZYfNCCCIGZNcKJYLDf9hi7MSWSKjag9",
+            "lessons": 408
+        },
+
+        {
+            "image": "anya.jpeg",
+            "title": "Complete How to Draw Anime & Manga Course", 
+            "description": "Learn how to bring to life your favorite animated characters!",
+            "link": "https://www.udemy.com/course/manga-art-school-anime-and-manga-style-character-drawing/",
+            "lessons": 53
+        },
+
+        {
+            "image": "digital_drawing.jpeg",
+            "title": "The Ultimate Digital Painting Course", 
+            "description": "One of the best courses for every digital art beginner.",
+            "link": "https://www.udemy.com/course/the-ultimate-digital-painting-course-beginner-to-advanced/", 
+            "lessons": 120
+        }
+    ]
+  }

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiMi</title>
+    <link rel="icon" href="/images/icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="/styles/registration-styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <script src="/scripts/registration-script.js"></script>
+    <div class="signUpContainer">
+        <h2 id="formTitle">Sign up</h2>
+        <div class="form">
+              
+            <div id = "inputBox1" class = "inputBox">
+                <p class = "inputError" id = "inputError0">You must fill this field</p>
+                <input id = "field0" type = "text" required = "required" onclick = "inputChange(0)">
+                <span id ="span0">username</span>
+                <i id = "icon0" class="fa-regular fa-user"></i>
+            </div>
+
+
+            <div id="inputBox2" class="inputBox">
+                <p class="inputError" id="inputError1">You must fill this field</p>
+                <input id="field1" type="text" required="required" onclick="inputChange(1)" autocomplete="username">
+                <span id="span1">email</span>
+                <i id="icon1" class="fa-regular fa-envelope"></i>
+            </div>
+
+            <div id="inputBox3" class="inputBox">
+                <p class="inputError" id="inputError2">You must fill this field</p>
+                <input id="field2" type="password" required="required" onclick="inputChange(2); inputChange(3)" autocomplete="new-password">
+                <span id="span2">password</span>
+                <i id="icon2" class="fa-solid fa-lock"></i>
+
+            </div>
+            <div id="inputBox4" class="inputBox">
+                <p class="inputError" id="inputError3">You must fill this field</p>
+
+                <input id="field3" type="password" required="required" onclick="inputChange(2); inputChange(3)" autocomplete="new-password">
+                <span id="span3">confirm password</span>
+                <i id="icon3" class="fa-solid fa-lock"></i>
+            </div>
+
+            <div class="inputBox">
+                <input id="confirmButton" type="submit" value="Create account" onclick="createAccountButton()">
+            </div>
+            <p id="logInSwitch" onclick="switchFields(); refreshInputs()">Already have an account? Click here to log in!</p>
+
+        </div>
+    </div>
+</body>
+
+</html>

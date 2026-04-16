@@ -1,0 +1,209 @@
+/* variables */
+/* variables */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, sans-serif;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  height: 100vh;
+  background: #223243;
+}
+
+h2 {
+  position: relative;
+  font-size: 3em;
+  font-weight: 500;
+  letter-spacing: normal;
+  color: #fff;
+  text-align: center;
+}
+
+span {
+  font-size: 1.3em;
+  font-weight: 300;
+  letter-spacing: normal;
+  color: rgba(255, 255, 255, 0.324);
+  position: absolute;
+  left: 0;
+  padding: 16px 0px 0px 0px;
+  margin-left: 60px;
+  transition: 0.5s ease;
+  pointer-events: none;
+}
+
+input {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  font-size: 1.3em;
+  font-weight: 300;
+  letter-spacing: normal;
+  color: #fff;
+  width: 100%;
+  padding: 15px 10px 16px 59px;
+  background: #223243;
+  border-radius: 30px;
+  transition: 0.5s;
+  outline: none;
+}
+
+input[type=submit] {
+  font-size: 1.3em;
+  font-weight: 500;
+  letter-spacing: normal;
+  color: #223243;
+  padding: 14px 0;
+  box-shadow: -5px -5px 15px rgba(255, 255, 255, 0.1), 5px 5px 15px rgba(0, 0, 0, 0.35), inset -5px -5px 15px rgba(255, 255, 255, 0.1), inset 5px 5px 15px rgba(0, 0, 0, 0.35);
+  background: #EFC3F5;
+  cursor: pointer;
+}
+
+.signUpContainer {
+  padding: 35px 10px;
+  border-radius: 25px;
+  background-color: rgba(255, 255, 255, 0.324);
+}
+
+.form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 30px 5px;
+}
+
+.inputBox {
+  position: relative;
+  width: 100%;
+  margin: 10px;
+}
+.inputBox input:focus ~ span, .inputBox input:valid ~ span {
+  border: 1px solid #EFC3F5;
+  font-size: 0.6em;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #EFC3F5;
+  transform: translateX(-25px) translateY(-7px);
+  padding: 0 8px;
+  border-radius: 10px;
+  background: #223243;
+  transition: 0.5s;
+}
+
+.fa-solid, .fa-regular {
+  position: absolute;
+  left: 0;
+  margin-top: 20px;
+  padding: 0px 10px 0px 20px;
+  color: #EFC3F5;
+  font-size: 1.2em;
+  border-right: 1px solid #EFC3F5;
+}
+
+.inputError {
+  border: 1px solid #D62839;
+  font-size: 0.6em;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: #D62839;
+  position: absolute;
+  padding: 0 8px;
+  border-radius: 10px;
+  margin-left: 20px;
+  margin-bottom: 50px;
+  background: #223243;
+  opacity: 0;
+  transition: opacity 1s, transform 0.5s;
+}
+
+.show {
+  opacity: 1;
+  transform: translateX(25px);
+}
+
+.hide {
+  opacity: 0;
+  transform: translateX(25px);
+}
+
+p {
+  font-size: 1em;
+  font-weight: 300;
+  letter-spacing: normal;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  bottom: 0;
+  cursor: pointer;
+}
+
+.signUpContainer a {
+  font-weight: 500;
+}
+
+/*telefon landscape*/
+@media screen and (orientation: landscape) {
+  body {
+    height: 100vw;
+    padding: 50px;
+  }
+  .signUpContainer {
+    height: 80vw;
+  }
+}
+/* tableta portrait */
+@media only screen and (min-width: 500px) and (orientation: portrait) {
+  body {
+    height: 100vh;
+  }
+  h2 {
+    font-size: 3rem;
+  }
+  .signUpContainer {
+    width: 50vh;
+    height: auto;
+  }
+}
+/* tableta landscape */
+@media only screen and (min-width: 800px) and (orientation: landscape) {
+  body {
+    height: 100vh;
+  }
+  h2 {
+    font-size: 3rem;
+  }
+  .signUpContainer {
+    height: auto;
+    width: 50vw;
+  }
+}
+/* pc */
+@media only screen and (min-width: 1300px) {
+  body {
+    height: 100vh;
+    width: 100vw;
+  }
+  h2 {
+    font-size: 3rem;
+  }
+  .signUpContainer {
+    height: auto;
+    width: 30vw;
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+}/*# sourceMappingURL=registration-styles.css.map */

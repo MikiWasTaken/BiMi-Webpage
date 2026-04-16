@@ -1,0 +1,56 @@
+<cards>
+    <card>
+        <image-src>img1.jpg</image-src>
+        <title>Genos</title>
+        <author>Bibi</author>
+        <rating>5</rating>
+    </card>
+    <card>
+        <image-src>img2.jpg</image-src>
+        <title>Pizi Uizi</title>
+        <author>Miki</author>
+        <rating>52</rating>
+    </card>
+    <card>
+        <image-src>img3.jpg</image-src>
+        <title>Nautilus</title>
+        <author>Bibi</author>
+        <rating>52</rating>
+    </card>
+    <card>
+        <image-src>img4.jpg</image-src>
+        <title>Copycat</title>
+        <author>Miki</author>
+        <rating>52</rating>
+    </card>
+    <card>
+        <image-src>img5.png</image-src>
+        <title>Beemo</title>
+        <author>Bibi</author>
+        <rating>52</rating>
+    </card>
+    <card>
+        <image-src>img6.jpg</image-src>
+        <title>Pădurice</title>
+        <author>Bibi</author>
+        <rating>52</rating>
+    </card>
+    <card>
+        <image-src>img7.jpeg</image-src>
+        <title>The blue dot</title>
+        <author>Miki</author>
+        <rating>52</rating>
+    </card>
+    <card>
+        <image-src>img8.png</image-src>
+        <title>One punch man</title>
+        <author>Bibi</author>
+        <rating>52</rating>
+    </card>
+    <card>
+        <image-src>img9.jpeg</image-src>
+        <title>Uțu lebăduțu</title>
+        <author>Miki</author>
+        <rating>52</rating>
+    </card>
+</cards>

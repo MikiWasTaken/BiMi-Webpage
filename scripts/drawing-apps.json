@@ -1,0 +1,69 @@
+{
+    "apps": [
+        {
+            "image": "adobe-photoshop.png",
+            "link": "https://www.adobe.com/ro/products/photoshop.html",
+            "title": "Adobe Photoshop"
+        },
+
+        {
+            "image": "clip-studio-paint.png",
+            "link": "https://www.clipstudio.net/en/purchase/trial/?shortlink=4eswztj3&amp;lpid=Trial_en&amp;laf_xp=custom&amp;lsource_caller=ui",
+            "title": "Clip Studio Paint"
+        },
+
+        {
+            "image": "Procreate-icon.png",
+            "link": "https://procreate.com/",
+            "title": "Procreate"
+        },
+
+        {
+            "image": "krita.png",
+            "link": "https://krita.org/en/",
+            "title": "Krita"
+        },
+
+        {
+            "image": "adobe-illustrator.png",
+            "link": "https://www.adobe.com/products/illustrator.html",
+            "title": "Adobe Illustrator"
+        },
+
+        {
+            "image": "affinity-designer.png",
+            "link": "https://affinity.serif.com/en-us/designer/",
+            "title": "Affinity Designer"
+        },
+
+        {
+            "image": "huion-sketch.png",
+            "link": "https://huion-sketch.en.uptodown.com/android/download",
+            "title": "Huion Sketch"
+        },
+
+        {
+            "image": "adobe-fresco.png",
+            "link": "https://www.adobe.com/products/fresco.html",
+            "title": "Adobe Fresco"
+        },
+
+        {
+            "image": "ibis-paint.png",
+            "link": "https://play.google.com/store/apps/details?id=jp.ne.ibis.ibispaintx.app&amp;lhl=en_US&amp;lpli=1",
+            "title": "Ibis Paint"
+        },
+
+        {
+            "image": "medibang.png",
+            "link": "https://medibangpaint.com/en/",
+            "title": "Medibang"
+        },
+
+        {
+            "image": "mypaint-icon.png",
+            "link": "https://mypaint.app/downloads/",
+            "title": "My Paint"
+        }
+    ]
+}

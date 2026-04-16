@@ -1,0 +1,348 @@
+.card {
+  width: 260px;
+  height: 325px;
+  position: static;
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 10px;
+  padding-bottom: 15px;
+}
+.card .imgContainer {
+  width: 100%;
+  height: 180px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+.card .imgContainer img {
+  width: 100%;
+  height: auto;
+  position: absolute;
+  top: 0%;
+}
+.card .myTitle {
+  font-size: 1.1em;
+  padding: 15px 0 20px 5px;
+}
+.card .content {
+  font-size: 0.8em;
+  margin-top: -15px;
+  padding-left: 5px;
+}
+.card .info {
+  font-size: 1em;
+  margin-top: 15px;
+  position: absolute;
+  padding: 10px 0 0 6px;
+}
+.card button {
+  font-size: 0.9em;
+  margin-top: 15px;
+  margin-left: 160px;
+  padding: 10px;
+  background-color: #333;
+  border: 0px;
+  color: #fff;
+  border-radius: 20px;
+}
+.card button:hover {
+  background-color: #1c1c1d;
+}
+
+@media screen and (orientation: landscape) {
+  .card {
+    width: 230px;
+    height: 295px;
+    position: static;
+  }
+  .card .imgContainer {
+    height: 140px;
+  }
+  .card button {
+    margin-top: 20px;
+    margin-left: 140px;
+  }
+}
+/* variables */
+/* variables */
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+h1 {
+  margin-bottom: 50px;
+  position: relative;
+  left: -250px;
+  color: white;
+  text-align: center;
+  font-size: 3em;
+  opacity: 0;
+}
+
+li {
+  list-style: none;
+}
+
+header {
+  background-color: #333;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  width: 100%;
+}
+
+.wrapper {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.menu-nav {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: stretch;
+  align-content: normal;
+  font-family: "Poppins", sans-serif;
+}
+.menu-nav p {
+  display: none;
+}
+.menu-nav img {
+  height: 34px;
+}
+.menu-nav ul {
+  display: flex;
+}
+.menu-nav a,
+.menu-nav .active {
+  display: block;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 4px 15px;
+  display: block;
+}
+.menu-nav .active {
+  background-color: #1c1c1d;
+  position: relative;
+}
+.menu-nav .active:hover ul {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: normal;
+}
+.menu-nav a:hover {
+  background-color: #1c1c1d;
+}
+.menu-nav .submenu {
+  display: none;
+  position: absolute;
+  top: 46px;
+  left: 0;
+  background-color: #333;
+  width: 115px;
+}
+.menu-nav .submenu li {
+  width: 100%;
+}
+.menu-nav .submenu a {
+  padding: 15px;
+}
+
+main {
+  min-height: 100vh;
+  margin-top: 46px;
+}
+
+.main-section {
+  background: rgb(28, 28, 29) url("/images/learning.png") no-repeat center top;
+  background-size: cover;
+  width: 100%;
+  font-size: 26px;
+  font-family: "Times New Roman";
+  color: #fff;
+}
+.main-section i, .main-section p {
+  text-shadow: 5px 5px 5px #25291c;
+}
+.main-section p {
+  float: right;
+}
+
+.color-overlay {
+  width: 100%;
+  height: 100%;
+  padding: 30px 0;
+  background: linear-gradient(to right, rgba(0, 159, 183, 0.52), rgba(37, 41, 28, 0.73));
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  align-content: normal;
+}
+
+section {
+  width: 100%;
+  padding: 50px 0px;
+  font-family: "Poppins", sans-serif;
+}
+
+.gradient {
+  background: linear-gradient(to bottom, #154D55, #AF7595, #F5EBE0);
+}
+
+.section0 #pBackground {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  background-color: rgba(112, 112, 112, 0.3);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  margin: 2% 8%;
+  padding: 2%;
+  opacity: 0;
+}
+.section0 p {
+  color: #fff;
+  font-size: 1.1em;
+  line-height: 140%;
+  text-align: center;
+}
+.section0 .wrapper {
+  overflow: hidden;
+}
+
+.section1 {
+  background-size: cover;
+}
+.section1 .wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: normal;
+  overflow: hidden;
+}
+.section1 h1 {
+  font-size: 2.8em;
+}
+
+.card {
+  margin: 20px;
+}
+
+#cards1 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: stretch;
+  align-content: normal;
+  width: 100%;
+}
+
+footer {
+  background-color: #333;
+  padding: 15px 0;
+}
+footer ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: stretch;
+  align-content: normal;
+  color: #fff;
+}
+
+/*telefon landscape*/
+@media screen and (orientation: landscape) {
+  .section0 h1 {
+    font-size: 3em;
+  }
+  .section0 p {
+    color: #fff;
+    font-size: 0.7em;
+    line-height: 140%;
+    text-align: center;
+  }
+}
+/* tableta portrait */
+@media only screen and (min-width: 500px) {
+  .main-section {
+    font-size: 40px;
+  }
+  .section0 h1 {
+    font-size: 5em;
+  }
+  .section0 #pBackground {
+    margin: 0% 15%;
+  }
+  .section0 p {
+    color: #fff;
+    font-size: 30px;
+    line-height: 140%;
+  }
+}
+@media only screen and (min-width: 601px) {
+  .menu-nav .submenu {
+    top: 48px;
+  }
+  .menu-nav p {
+    display: flex;
+  }
+  .menu-nav img {
+    display: none;
+  }
+  .menu-nav a,
+  .menu-nav .active {
+    padding: 15px;
+  }
+}
+/* tableta landscape */
+@media only screen and (min-width: 800px) and (orientation: landscape) {
+  .section0 h1 {
+    font-size: 5em;
+  }
+  .section0 #pBackground {
+    margin: 0% 25%;
+  }
+  .section0 p {
+    color: #fff;
+    font-size: 20px;
+    line-height: 140%;
+  }
+}
+@media only screen and (min-width: 992px) {
+  .wrapper {
+    width: 940px;
+  }
+  .main-section {
+    height: calc(100vh - 48px);
+    font-size: 45px;
+  }
+  .main-section .wrapper {
+    width: 700px;
+  }
+  .color-overlay {
+    padding: 0;
+  }
+  .section0 h1 {
+    padding-top: 5%;
+    font-size: 5em;
+  }
+  .section0 #pBackground {
+    margin: 0% 20%;
+  }
+  .section0 p {
+    color: #fff;
+    font-size: 22px;
+    line-height: 140%;
+  }
+}
+/* pc *//*# sourceMappingURL=courses-stylesheet.css.map */

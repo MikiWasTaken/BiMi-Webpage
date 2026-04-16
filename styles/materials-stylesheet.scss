@@ -1,0 +1,684 @@
+@use 'cardstyles';
+// @import "https://fonts.googleapis.com/icon?family=Material+Icons";
+
+/* variables */
+$font-stack: Helvetica, sans-serif;
+$primary-color: #333;
+$secondary-color: #1c1c1d;
+
+$shadow-color: rgba(0, 0, 0, 0.5);
+/* variables */
+
+@mixin box-shadow {
+	box-shadow: 0 2px 6px 0 $shadow-color, 0 2px 6px 0 $shadow-color;
+    cursor: pointer;
+
+	&:hover {
+		box-shadow: 2px 4px 8px 0 $shadow-color, 0 4px 12px 0 $shadow-color;
+	}
+}
+
+@mixin flex( $direction: row, $wrap: nowrap, $justify: flex-start, $items: stretch, $content: normal ) { 
+	display: flex;
+	flex-direction: $direction;
+	flex-wrap: $wrap;
+	justify-content: $justify;
+	align-items: $items;
+	align-content: $content;
+}
+
+@mixin card-container( $width, $margin: 15px) {
+	width: $width;
+	margin-bottom: $margin;
+	border-radius: 15px;
+}
+
+@mixin modal-btn-in {
+	color: rgb(49, 54, 56);
+	float: right;
+	font-weight: bold;
+	background-color: rgba(28, 111, 122, 0.50);
+	padding: 5px 13px;
+	border: 1px solid rgba(0, 159, 183, 0.80);
+	border-radius: 5px;
+	&:hover,
+	&:focus {
+		color: #b3babd;
+		background-color: rgba(0, 71, 82, 0.80);
+		text-decoration: none;
+		cursor: pointer;
+	}
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.hidden {
+	visibility: hidden;
+	width: 0;
+	height:0;
+	margin: 0;
+}
+
+/* general styles */
+h2 {
+	text-align: center;
+	margin-bottom: 30px;
+	font-size: 26px;
+}
+
+li {
+	list-style: none;
+}
+
+svg {
+	filter: drop-shadow(3px 5px 2px $shadow-color);
+}
+
+header {
+	background-color: $primary-color;
+	position: fixed;
+	z-index: 1;
+	top: 0;
+	width: 100%;
+}
+
+.wrapper {
+	width: 90%;
+	margin: 0 auto;
+}
+
+.menu-nav {
+	@include flex($justify: space-between );
+	font-family: $font-stack;
+
+	p {
+		display: none;
+	}
+
+	img {
+		height: 34px;
+	}
+
+	ul {
+		display: flex;
+	}
+
+	a,
+	.active {
+		text-decoration: none;
+		color: aliceblue;
+		padding: 15px;
+    	display: block;
+	}
+
+	.active {
+		background-color: $secondary-color;
+		position: relative;
+		
+		&:hover ul {
+			@include flex( $direction: column );
+		}
+
+		a {
+			display: block;
+			//padding: 15px;
+		}
+		
+	}
+
+	a:hover {
+		background-color: $secondary-color;
+	}
+
+	.submenu {
+		display: none;
+		position: absolute;
+		top: 48px;
+		left: 0;
+		background-color: $primary-color;
+		width: 250px;
+		
+		li {
+			width: 100%;
+		}
+	}
+}
+
+main {
+	min-height: 100vh;
+	margin-top: 46px;
+	font-family: $font-stack;
+}
+
+.main-section {
+	background: $secondary-color url("../images/drawing_tools.png") no-repeat center top;
+	background-size: cover;
+	width: 100%;
+	font-size: 26px;
+	font-family:'Times New Roman';
+	color: #f5ebe0;
+
+	i, p {
+		text-shadow: 5px 5px 5px #25291c;
+	}
+	
+	p {
+		float: right;
+	}
+}
+
+section {
+	width: 100%;
+	padding: 30px 0;
+
+	&:nth-child(even) {
+		background-color: rgb(245, 235, 224);
+	}
+
+	&:nth-child(odd) {
+		background-color: rgb(244, 245, 246);
+	}
+
+	p {
+		font-size: 18px;
+	}
+}
+
+.section-description p {
+	margin: 0 0 15px;
+}
+
+.color-overlay {
+	width: 100%;
+	height: 100%;
+	padding: 30px 0;
+	background: linear-gradient(to right, rgba(0, 159, 183, 0.52), rgba(37, 41, 28, 0.73));
+	@include flex( $justify: center, $items: center );
+}
+
+#traditional-materials {
+
+	.card-container {
+		@include flex( $wrap: wrap, $justify: space-around);
+		margin-top: 60px;
+	}
+
+	.card {
+		@include card-container($width: 20%);
+		@include box-shadow;
+		position: relative;
+		padding: 0;
+
+		.modal-btn {
+			background-color: rgba(0, 0, 0, 0.4);
+			border-radius: 15px;
+			width: 100%;
+			height: 100%;
+			padding: 0;
+			position: absolute;
+			top: 0;
+			left: 0;
+			@include flex( $justify: center, $items: center );
+			color: #fff;
+			font-size: 5.5vw;
+			line-height: 8vw;
+			text-align: center;
+			padding: 0 7px;
+			box-sizing: border-box;
+		}
+
+		.imgContainer {
+			min-height: 17vw;
+			max-height: 17vw;
+		}
+	}
+}
+
+.apps-container {
+	@include flex( $wrap: wrap, $justify: space-around );
+	margin-top: 45px;
+	text-align: center;
+
+	div {
+		min-width: 123px;
+		padding: 0 5px 30px;
+	}
+
+	img {
+		@include card-container($width: 100px);
+		@include box-shadow;
+	}
+}
+
+.masterBox {
+	position: relative;
+	width: 77%;
+	margin: 0 auto 0;
+
+	.card {
+		@include flex( $direction: column, $justify: space-between );
+		@include card-container($width: 46vw, $margin: 0);
+		box-shadow: 0 4px 8px 0 $shadow-color, 0 6px 15px 0 $shadow-color;
+		max-width: 230px;
+
+		.imgContainer {
+			height: 232px;
+			max-height: 46vw;
+			img {
+				border-radius: 15px;
+			}
+		}
+
+		.description {
+			display: flex;
+			flex-direction: column;
+		}
+
+		.content {
+			font-size: 14px;
+		}
+
+		button {
+			@include box-shadow;
+			margin-left: 0;
+		}
+	}
+	
+}
+
+.containerBox {
+	overflow:hidden;
+	width: 100%;
+}
+
+.listBox {
+	width: 1200%; /*Change this depending of total number of "li" that you have and depending the number of "li" that you want to have per page. 
+	For example; if you have a total of 12 "li" and each one has a 25% you will need a width of 300% (25*12 = 300)*/
+	display: flex;
+
+	li {
+		width: 100%; /*Change this depending the number of "li" that you want to have per page. 
+		For example; if you want 4 "li" per page the width will be 25% because you have to complete the 100% (25*4 = 100)*/
+		padding: 20px;
+		@include flex( $justify: center);
+	}
+}
+
+.arrow {
+	position:absolute;
+	cursor: pointer;
+	top: 200px;
+}
+
+.back {
+	left: -3rem;
+}
+
+.forward {
+	right: -3rem;
+}
+
+.modal {
+	position: fixed; /* Stay in place */
+	z-index: 1; /* Sit on top */
+	padding-top: 100px; /* Location of the box */
+	left: 0;
+	top: 0;
+	width: 100%; /* Full width */
+	height: 100%; /* Full height */
+	overflow: auto; /* Enable scroll if needed */
+	/* background-color: rgb(0,0,0); Fallback color */
+	background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modal-content {
+	background-color: #b3babd;
+	margin: auto;
+	padding: 40px;
+	border: 3px solid rgba(0, 71, 82, 0.80);
+	border-radius: 5px;
+	width: 490px;
+	color: #313638;
+
+	ul {
+		overflow: hidden;
+	}
+
+	li {
+		font-size: 18px;
+		padding-bottom: 20px;
+	}
+
+	a {
+		text-decoration: none;
+		color: #1c6f7a;
+		
+		&:hover {
+			color: #004752;
+		}
+	}
+
+	.shop-button {
+		font-size: 25px;
+		margin-top: 15px;
+		@include modal-btn-in;
+	}
+}
+
+.modal-title {
+	display: flex;
+	
+	img {
+		height: 35px;
+		width: 35px;
+	}
+	
+	h2 {
+		font-size: 35px;
+		padding-left: 5px;
+		padding-bottom: 10px;
+	}
+}
+
+/* The Close Button */
+.close {
+	font-size: 28px;
+	@include modal-btn-in;
+}
+
+footer {
+	background-color: #333;
+	padding: 15px 0;
+
+	ul{
+		@include flex( $justify: space-around );
+		color: #fff;
+	}
+}
+
+
+/* general styles */
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px){
+
+	.menu-nav {
+		a,
+		.active {
+			padding: 4px 15px;
+		}
+
+		.submenu {
+			top: 46px;
+
+			a {
+				padding: 15px;
+			}
+		}
+    }
+
+	#traditional-materials {
+
+		.card {
+			width: 40%;
+
+			.imgContainer {
+				min-height: 34vw;
+				max-height: 34vw;
+			}
+		}
+	}
+
+    /* Modal Content */
+    .modal-content {
+		width: 75%;
+    }
+
+	.modal-title h2 {
+		font-size: 26px;
+		padding-left: 5px;
+		padding-bottom: 10px;
+    }
+}
+
+@media only screen and (max-height: 450px) and (orientation:landscape){
+	.masterBox {
+		.listBox {
+			width: 1200%;
+
+			li {
+				width: 100%;
+				
+				.card {
+					flex-direction: row;
+					width: 350px;
+					max-width: 350px;
+
+					.imgContainer {
+						width: auto;
+    					height: auto;
+    					min-width: 165px;
+						max-height: none;
+
+						img {
+							width: 100%;
+    						height: auto;
+						}
+					}
+
+					.description {
+						width: 50%;
+					}
+
+					.content {
+						flex-grow: 1;
+					}
+				}
+			}
+		}
+
+		.arrow {
+			top: 92px;
+		}
+
+		.forward {
+			right: calc(50% - 255px);
+		}
+
+		.back {
+			left: calc(50% - 255px);
+		}
+	}
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 601px) {
+
+	.menu-nav {
+		p {
+			display: flex;
+		}
+	
+		img {
+			display: none;
+		}
+
+		// a,
+		// .active {
+		// 	padding: 15px;
+		// }
+	}
+
+    .main-section {
+		font-size: 40px;
+    }
+
+	.section-description p {
+		margin: 0 0 15px;
+	}
+
+	#traditional-materials {
+
+		.card {
+			
+			.modal-btn {
+				font-size: 3vw;
+				line-height: 5vw;
+			}
+
+		}
+	}
+
+	.masterBox {
+
+		.card {
+			width: 24vw;
+
+			.imgContainer {
+				max-height: 24vw;
+			}
+		}
+	}
+	
+	.listBox {
+		width: 600%; /*Change this depending of total number of "li" that you have and depending the number of "li" that you want to have per page. 
+		For example; if you have a total of 12 "li" and each one has a 25% you will need a width of 300% (25*12 = 300)*/
+
+		li {
+			width: 50%; /*Change this depending the number of "li" that you want to have per page. 
+			For example; if you want 4 "li" per page the width will be 25% because you have to complete the 100% (25*4 = 100)*/
+		}
+	}
+
+	.arrow {
+		position:absolute;
+		cursor: pointer;
+		top: 200px;
+	}
+
+	.back {
+		left: -3rem;
+	}
+
+	.forward {
+		right: -3rem;
+	}
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+    h2 {
+		font-size: 40px;
+    }
+    
+    .wrapper {
+        width: 940px;
+    }
+	
+    .menu-nav {
+		
+		a,
+		.active {
+			//padding: 15px;
+
+			&:hover ul{
+				@include flex( $direction: column );
+			}
+		}
+    }
+
+    main {
+        margin-top: 48px;
+    }
+
+    .main-section {
+        height: calc(100vh - 48px);
+        font-size: 45px;
+		
+		.wrapper {
+			width: 700px;
+		}
+    }
+
+    section {
+		@include flex( $wrap: wrap, $content: center );
+		padding: 50px 0;
+		min-height: calc(100vh - 100px);
+    }
+
+	.section-description p {
+		margin: 0 0 15px;
+	}
+
+    .color-overlay {
+		padding: 0;
+    }
+
+	#traditional-materials {
+
+		.card {
+
+			.modal-btn {
+				// display: none;
+				// background-color: rgba(0, 0, 0, 0.5);
+				font-size: 30px;
+    			line-height: 50px;
+			}
+
+			// &:hover {
+			// 	box-shadow: 4px 8px 8px 0 $shadow-color, 0 6px 20px 0 $shadow-color;
+			// 	cursor: pointer;
+
+			// 	.modal-btn {
+			// 		@include flex( $justify: center, $items: center );
+			// 	}
+			// }
+
+			.imgContainer {
+				height: 188px;
+				min-height: auto;
+    			max-height: initial;
+			}
+		}
+	}
+
+	.masterBox {
+  		width: 80%;
+
+		.card {
+			width: 100%;
+
+			.imgContainer {
+				height: 200px;
+			}
+		}
+	}
+	
+	.listBox {
+		width: 400%; /*Change this depending of total number of "li" that you have and depending the number of "li" that you want to have per page. 
+		For example; if you have a total of 12 "li" and each one has a 25% you will need a width of 300% (25*12 = 300)*/
+
+		li {
+			width: 33.3%; /*Change this depending the number of "li" that you want to have per page. 
+			For example; if you want 4 "li" per page the width will be 25% because you have to complete the 100% (25*4 = 100)*/
+		}
+	}
+
+	.arrow {
+		position:absolute;
+		cursor: pointer;
+		top: 200px;
+	}
+
+	.back {
+		left: -3rem;
+	}
+
+	.forward {
+		right: -3rem;
+	}
+}

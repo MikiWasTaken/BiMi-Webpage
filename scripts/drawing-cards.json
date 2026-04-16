@@ -1,0 +1,27 @@
+{
+    "cards": [
+        {
+            "title": "Drawing pencils",
+            "image": "pencils.png",
+            "alt": "image with pencils"
+        },
+    
+        {
+            "title": "Drawing accessories",
+            "image": "accessories.png",
+            "alt": "image with drawing accessories"
+        },
+    
+        {
+            "title": "Sketchbooks and Canvas",
+            "image": "sketchbooks.png",
+            "alt": "image with sketchbook"
+        },
+    
+        {
+            "title": "Painting tools",
+            "image": "painting.png",
+            "alt": "image with painting tools"
+        }
+    ]
+}

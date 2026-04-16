@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiMi</title>
+    <link rel="icon" href="images/icon.png">
+    <link href="styles/materials-stylesheet.css" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <script src="scripts/modal.js"></script>
+    <script defer src="scripts/carousel.js"></script>
+    <script src="scripts/drawing-cards.js"></script>
+    <script src="scripts/drawing-apps.js"></script>
+    <script src="scripts/tablet-cards.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="wrapper">
+                <nav class="menu-nav">
+                    <ul>
+                        <li><a href="index.html"><p>Courses</p><img src="images/icons-courses.png" alt="Courses"></a></li>
+                        <li class="active">
+                            <p>Materials</p>
+                            <img src="images/icons-drawing.png" alt="Materials">
+                            <ul class="submenu">
+                                <li><a href="#traditional-materials">Drawing and painting materials</a></li>
+                                <li><a href="#drawing-apps">Drawing apps and sites</a></li>
+                                <li><a href="#tablets">Drawing tablets</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="galerie.html"><p>Gallery</p><img src="images/icons-gallery.png" alt="Gallery"></a></li>
+                    </ul>
+                    <a href="registration.html"><p>Login</p><img src="images/icons-login.png" alt="Login"></a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <div class="main-section">
+                <div class="color-overlay">
+                    <div class="wrapper">
+                        <i>
+                            "One must always draw, draw with the eyes, when one cannot draw with a pencil." <br>
+                        </i>
+                        <p>Balthus</p>
+                    </div>
+                </div>
+            </div>
+            <section id="traditional-materials">
+                <div class="wrapper">
+                    <h2>Essential drawing and painting materials</h2>
+                    <div class="section-description">
+                        <p>When we were young, many of us began drawing without giving much thought to the materials or tools we used. A simple pencil and notebook paper were often sufficient to get the job done.</p>
+                        <p>As you become more dedicated to your artwork, regardless of your age, you may find yourself becoming more mindful of the materials you use.</p>
+                        <p>This post will provide a list of essential drawing materials and tools for artists who are beginning to take their drawing more seriously.</p>
+                    </div>
+                    <div class="card-container" onclick="openModal(event)" id="cards">
+                        
+                    </div>
+                </div>
+            </section>
+            <section id="drawing-apps">
+                <div class="wrapper">
+                    <h2>The best drawing apps</h2>
+                    <div class="section-description">
+                        <p>Drawing software and apps are essential tools for both amateur and professional digital artists.</p>
+                        <p>They provide a wide range of capabilities, allowing users to create, edit, and often publish their artwork, including sketches, illustrations, and diagrams.</p>
+                        <p>The folowing list presents a compilation of the best drawing software for you to consider and review.</p>
+                    </div>
+                    <div class="apps-container" id="apps">
+                        
+                    </div>
+                </div>
+            </section>
+            <section id="tablets">
+                <div class="wrapper">
+                    <h2>The best drawing tablets available now</h2>
+                    <div class="section-description">
+                        <p>Investing in high-quality drawing tablets can make creating stunning digital artwork much easier.</p>
+                        <p>The market offers a variety of options, including tablets with built-in screens and graphics tablets that require an external monitor.</p>
+                        <p>Whether you're new to digital art, a student, or an experienced professional, you can find a suitable option from our list of the best digital art tablets.</p>
+                    </div>
+                    <div class="masterBox">
+                        <div class="containerBox">
+                            <svg width="44" height="44" class="arrow back">
+                                <circle cx="22" cy="22" r="20" style="fill:rgb(176, 187, 189);stroke-width:3;stroke:rgb(110, 116, 119)"/>
+                                <line x1="20" y1="22" x2="37" y2="22" style="stroke:rgb(45, 54, 56);stroke-width:5"/>
+                                <polygon points="22,10 22,33 7,22" style="fill:rgb(45, 54, 56);"/>
+                            </svg>
+                            <ul class="listBox" onclick="openModal(event)" id="cardBox">
+                                
+                            </ul>
+                            <svg width="44" height="44" class="arrow forward">
+                                <circle cx="22" cy="22" r="20" style="fill:rgb(176, 187, 189);stroke-width:3;stroke:rgb(110, 116, 119)"/>
+                                <line x1="7" y1="22" x2="30" y2="22" style="stroke:rgb(45, 54, 56);stroke-width:5"/>
+                                <polygon points="22,10 22,33 37,22" style="fill:rgb(45, 54, 56);"/>
+                            </svg>
+                        </div>
+                    </div>  
+                </div>
+            </section>
+            <div class="modal hidden" id="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div class="hidden" id="modal1">
+                    <div class="modal-title">
+                        <img src="images/pencil_icon.png" alt="pencil icon">
+                        <h2>Drawing pencils</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <a href="https://www.amazon.com/Staedtler-Lumograph-Graphite-Sketching-Attractive/dp/B000X06LQE?th=1">Staedtler Lumograph Graphite Drawing Pencils</a>
+                            <p>Best overall drawing pencil</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/BIC-Velocity-Mechanical-Pencil-2-Count/dp/B01MZE2FY8/ref=sr_1_2?crid=2OKQ451N7O3KV&amp;keywords=BIC+Velocity+Max+Mechanical+Pencil%2C+Thick+Point+%280.9mm%29%2C+2-Count&amp;qid=1683452084&amp;sprefix=bic+velocity+max+mechanical+pencil%2C+thick+point+0.9mm+%2C+2-count%2Caps%2C172&amp;sr=8-2">BIC Velocity Max Mechanical Pencil</a>
+                            <p>Best overall (backup) drawing pencil</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Faber-castell-Pitt-Graphite-Master-Set/dp/B01873IKCG/ref=sr_1_1?crid=ACVB3LAGA056&amp;keywords=Faber-Castell+Pitt+Graphite+Master+Set&amp;qid=1683452224&amp;sprefix=faber-castell+pitt+graphite+master+set%2Caps%2C276&amp;sr=8-1">Faber-Castell Pitt Graphite Master Set</a>
+                            <p>Best drawing pencil for blending</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Koh-i-Noor-Mechanical-Hardtmuth-Holder-5311CN1005PK/dp/B009PKK8B2/ref=sr_1_6?crid=31ZRO7KTDG2P8&amp;keywords=Koh-I-Noor%2BAll%2BMetal%2BLead%2BHolder&amp;qid=1683452347&amp;sprefix=koh-i-noor%2Ball%2Bmetal%2Blead%2Bholder%2Caps%2C189&amp;sr=8-6&amp;th=1">Koh-I-Noor All Metal Lead Holder</a><br>
+                            <a href="https://www.amazon.com/Koh-I-Noor-Progresso-Woodless-Graphite-FA8911-4BC/dp/B005JDF1DO/ref=sr_1_3?crid=97SFGUIDSEA3&amp;keywords=Koh-I-Noor%2BJumbo%2BGraphite%2BStick%2BSet%2C%2B2B%2Band%2B4B%2BDegrees&amp;qid=1683452452&amp;sprefix=koh-i-noor%2Bjumbo%2Bgraphite%2Bstick%2Bset%2C%2B2b%2Band%2B4b%2Bdegrees%2Caps%2C176&amp;sr=8-3&amp;th=1">Koh-I-Noor Jumbo Graphite Stick</a>
+                            <p>Best drawing pencils for creating chunky lines</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Derwent-Graphic-Drawing-Pencils-34214/dp/B000J69KZQ/ref=sr_1_5?crid=3CTC8J5HP7F1&amp;keywords=Derwent%2BGraphic%2BDrawing%2BPencils&amp;qid=1683452659&amp;sprefix=derwent%2Bgraphic%2Bdrawing%2Bpencils%2Caps%2C258&amp;sr=8-5&amp;th=1">Derwent Graphic Drawing Pencils</a>
+                            <p>Best-looking drawing pencil</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Caveco-CSSP-NV-Classic-Mechanical-Genuine/dp/B07K571KD3/ref=sr_1_1?crid=30JDQA8OT2GPF&amp;keywords=Kaweco+Classic+Sport+Mechanical+Pencil&amp;qid=1683452705&amp;sprefix=kaweco+classic+sport+mechanical+pencil%2Caps%2C187&amp;sr=8-1">Kaweco Classic Sport Mechanical Pencil</a>
+                            <p>Best looking mechanical drawing pencil</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Pentel-Automatic-Drafting-Pencil-PG1017C/dp/B000GAXKGU/ref=sr_1_1?crid=XY2F1JFMVYYX&amp;keywords=Pentel%2BGraph%2BGear%2B1000%2BMechanical%2BDrafting%2BPencil&amp;qid=1683452858&amp;sprefix=pentel%2Bgraph%2Bgear%2B1000%2Bmechanical%2Bdrafting%2Bpencil%2Caps%2C180&amp;sr=8-1&amp;th=1">Pentel Graph Gear 1000 Mechanical Drafting Pencil</a>
+                            <p>Best drawing pencil for linen or canvas</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Generals-Charcoal-Drawing-Pencils-Eraser/dp/B000KGCUSE/ref=sr_1_5?crid=1G7J6XN9LKTGG&amp;keywords=General+Pencil+Charcoal+Pencils&amp;qid=1683453205&amp;sprefix=general+pencil+charcoal+pencils%2Caps%2C171&amp;sr=8-5">General Pencil Charcoal Pencils</a>
+                            <p>Best charcoal drawing pencil</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Faber-Castel-110060-Polychromos-Colored-Pencil/dp/B000C6RHBW/ref=sr_1_5?crid=SMXUCRY60B7U&amp;keywords=Faber-Castel%2B110060%2BPolychromos%2BColored%2BPencil%2BSet%2BIn%2BMetal%2BTin&amp;qid=1683453269&amp;sprefix=faber-castel%2B110060%2Bpolychromos%2Bcolored%2Bpencil%2Bset%2Bin%2Bmetal%2Btin%2Caps%2C168&amp;sr=8-5&amp;th=1">Faber-Castel 110060 Polychromos Colored Pencil Set</a>
+                            <p>Best colored pencils for drawing</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Cretacolor-72-Aqua-Monolith-Metal/dp/B001G844SY/ref=sr_1_2?crid=2X8XESTI9O77E&amp;keywords=Cretacolor%2B72%2BAqua%2BMonolith%2BMetal%2BTin%2BSet&amp;qid=1683453338&amp;sprefix=cretacolor%2B72%2Baqua%2Bmonolith%2Bmetal%2Btin%2Bset%2Caps%2C169&amp;sr=8-2&amp;th=1">Cretacolor 72 Aqua Monolith Metal Tin Set</a>
+                            <p>Best colored pencils for watercolor painting</p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal2">
+                    <div class="modal-title">
+                        <img src="images/eraser_icon.png" alt="eraser icon">
+                        <h2>Drawing accessories</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <p>Kneaded eraser</p>
+                            <a href="https://www.amazon.com/Prismacolor-Premier-Kneaded-Rubber-Eraser/dp/B00B4M592M/ref=sr_1_3?crid=2ELG2UW9CVDSL&amp;keywords=Prismacolor+kneaded+rubber+eraser&amp;qid=1683455241&amp;sprefix=prismacolor+kneaded+rubber+eraser%2Caps%2C392&amp;sr=8-3">Prismacolor kneaded rubber eraser</a>
+                        </li>
+                        <li>
+                            <p>Vinyl eraser</p>
+                            <a href="https://www.amazon.com/Faber-Castell-Dust-Free-Vinyl-Erasers-each/dp/B000KTAMJU/ref=sr_1_1?crid=2YWBT9IS1776N&amp;keywords=Faber-Castell+vinyl+eraser&amp;qid=1683455354&amp;sprefix=faber-castell+vinyl+eraser%2Caps%2C200&amp;sr=8-1">Faber-Castell vinyl eraser</a>
+                        </li>
+                        <li>
+                            <p>Gum eraser</p>
+                            <a href="https://www.amazon.com/General-Pencil-136EBP-Artist-Eraser/dp/B07BXYJ96Q/ref=sr_1_5?crid=1OI77T3EGRGFN&amp;keywords=Cretacolor+Caramel+Fine+Art+Gum+Eraser&amp;qid=1683455463&amp;sprefix=cretacolor+caramel+fine+art+gum+eraser%2Caps%2C173&amp;sr=8-5">General Pencil 136EBP Artist Gum Eraser</a>
+                        </li>
+                        <li>
+                            <p>Plastic eraser</p>
+                            <a href="https://www.amazon.com/Staedtler-526-50-Plastic-Erasers/dp/B004HIW02M/ref=sr_1_5?crid=1RVK1DMS4RVC6&amp;keywords=Staedtler+Mars+plastic+eraser&amp;qid=1683455631&amp;sprefix=staedtler+mars+plastic+eraser%2Caps%2C184&amp;sr=8-5">Staedtler Mars plastic eraser</a>
+                        </li>
+                        <li>
+                            <p>Precise line erasers:</p>
+                            <a href="https://www.amazon.com/General-Pencil-Pencil-Eraser-GPBM2-BP-GPBM2-3RBP/dp/B07FDP1TQB/ref=sr_1_1?crid=Q6Y0TJHWIOAA&amp;keywords=General%E2%80%99s+Factis+Mechanical+Eraser&amp;qid=1683455723&amp;sprefix=general+s+factis+mechanical+eraser%2Caps%2C178&amp;sr=8-1">General’s Factis Mechanical Eraser</a><br>
+                            <a href="https://www.amazon.com/Faber-Castell-Faber-Castell-Perfection-Eraser/dp/B00TUFV3XY/ref=sr_1_1?crid=1ACO760YU2E3V&amp;keywords=Faber-Castell+Perfection+Eraser+Pencil&amp;qid=1683455948&amp;sprefix=faber-castell+perfection+eraser+pencil%2Caps%2C181&amp;sr=8-1">Faber-Castell Perfection Eraser Pencil</a><br>
+                            <a href="https://www.amazon.com/Tombow-57315-Eraser-Refill-Precision/dp/B00O98USLU/ref=sr_1_5?crid=18RY7YYICPGQ1&amp;keywords=Tombow%2BMono%2BZero%2BEraser&amp;qid=1683456156&amp;sprefix=tombow%2Bmono%2Bzero%2Beraser%2Caps%2C190&amp;sr=8-5&amp;th=1">Tombow Mono Zero Eraser</a>
+                        </li>
+                        <li>
+                            <p>Rubber eraser</p>
+                            <a href="https://www.amazon.com/Cretacolor-Monolith-Eraser-Large/dp/B005VQWOR0/ref=sr_1_5?crid=2OIZXOV2Q5EA0&amp;keywords=Cretacolor+Monolith+Eraser&amp;qid=1683456080&amp;sprefix=cretacolor+monolith+eraser%2Caps%2C184&amp;sr=8-5">Cretacolor Monolith Eraser</a>
+                        </li>
+                        <li>
+                            <p>Electric sharpeners:</p>
+                            <a href="https://www.amazon.com/dp/B00006IEI4?tag=artmedia04-20&linkCode=ogi&amp;th=1&amp;psc=1&amp;language=en_US&amp;asc_source=amazon-associates&amp;asc_campaign=amazon-associates&amp;asc_refurl=https%3A%2F%2Fwww.artnews.com%2Fart-news%2Fproduct-recommendations%2Fbest-pencil-sharpeners-1202697590%2F">X-ACTO Pro Electric Pencil Sharpener</a><br>
+                            <a href="https://www.amazon.com/Bostitch-Personal-Electric-Sharpener-EPS4-BLUE/dp/B00125KXGI/ref=sr_1_5?crid=27FQHCJYBI1OE&amp;keywords=Bostitch%2BElectric%2BPencil%2BSharpener&amp;qid=1683456773&amp;sprefix=bostitch%2Belectric%2Bpencil%2Bsharpener%2Caps%2C192&amp;sr=8-5&amp;th=1">Bostitch Electric Pencil Sharpener</a><br>
+                            <a href="https://www.amazon.com/PowerMe-Electric-Pencil-Sharpener-Operated/dp/B01MU6QH6M/ref=sr_1_5?crid=9ZT2HYB4METH&amp;keywords=PowerMe%2BElectric%2BPencil%2BSharpener&amp;qid=1683456788&amp;sprefix=powerme%2Belectric%2Bpencil%2Bsharpener%2Caps%2C179&amp;sr=8-5&amp;th=1">PowerMe Electric Pencil Sharpener</a>
+                        </li>
+                        <li>
+                            <p>Classic sharpeners:</p>
+                            <a href="https://www.amazon.com/Faber-Castell-GRIP-Trio-Pencil-Sharpener/dp/B003UVL3RK/ref=sr_1_2?crid=3MBTLDV1BD14P&amp;keywords=Faber-Castell+Grip+Trio+Sharpener&amp;qid=1683456804&amp;sprefix=faber-castell+grip+trio+sharpener%2Caps%2C180&amp;sr=8-2">Faber-Castell Grip Trio Sharpener</a><br>
+                            <a href="https://www.amazon.com/Staedtler-Metal-Double-Sharpener-512001BK/dp/B005D5ZOH6/ref=sr_1_5?crid=TLXWJIHLA6GZ&amp;keywords=Staedtler%2BMetal%2BDouble%2BHole%2BSharpener&amp;qid=1683456848&amp;sprefix=staedtler%2Bmetal%2Bdouble%2Bhole%2Bsharpener%2Caps%2C179&amp;sr=8-5&amp;th=1">Staedtler Metal Double Hole Sharpener</a>
+                        </li>
+                        <li>
+                            <p>Stumps:</p>
+                            <a href="https://www.amazon.com/Blending-Tortillions-Blenders-Sandpaper-Sharpener/dp/B0851M3749/ref=sr_1_5?crid=3FYG587YLDGQ5&amp;keywords=Pro+Art+Blending+Paper+Stumps&amp;qid=1683457365&amp;sprefix=pro+art+blending+paper+stumps%2Caps%2C174&amp;sr=8-5">Blending Stumps</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal3">
+                    <div class="modal-title">
+                        <img src="images/sketchbook_icon.png" alt="pencil icon">
+                        <h2>Sketchbooks and Canvas</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <a href="https://www.amazon.com/Moleskine-Cover-Sketchbook-Plain-Large/dp/8883701151/ref=sr_1_1?crid=28A0TDUTNTJIZ&amp;keywords=Moleskine%2BArt%2BCollection%2BSketchbook&amp;qid=1683453764&amp;sprefix=moleskine%2Bart%2Bcollection%2Bsketchbook%2Caps%2C164&amp;sr=8-1&amp;th=1">Moleskine Art Collection Sketchbook</a>
+                            <p>Sketchbook great for traveling</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Leda-Art-Supply-Sketchbook-Artists/dp/B01N30Q54Q/ref=sr_1_5?crid=JJJZMGU4VQ7O&amp;keywords=Leda+Art+Supply+Premium+Sketchbook&amp;qid=1683453789&amp;sprefix=leda+art+supply+premium+sketchbook%2Caps%2C176&amp;sr=8-5">Leda Art Supply Premium Sketchbook</a>
+                            <p>Sketchbook for beginners and for practising</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Strathmore-400-Sketch-Pads-12/dp/B0027A39PY/ref=sr_1_1?crid=3LNHM9MGUW7XR&amp;keywords=Strathmore%2B400%2BSeries%2BSketch%2BPad&amp;qid=1683453814&amp;sprefix=strathmore%2B400%2Bseries%2Bsketch%2Bpad%2Caps%2C192&amp;sr=8-1&amp;th=1">Strathmore 400 Series Sketch Pad</a>
+                            <p>Sketchbook for professional artists</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Bellofy-Large-Sketchbook-Sketching-Beginners/dp/B08GGDCJK6/ref=sr_1_5?crid=2ALV5Q8SQQXLY&amp;keywords=Bellofy+Artist+Sketchbook&amp;qid=1683453851&amp;sprefix=bellofy+artist+sketchbook%2Caps%2C175&amp;sr=8-5">Bellofy Artist Sketchbook</a>
+                            <p>Sketchbook for mixed media</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Canson-Artist-Watercolor-Side-Wire/dp/B018QCQONA/ref=sr_1_1?crid=32KSTF251SNHJ&amp;keywords=Canson%2BArtist%2BSeries%2BWatercolor%2BPad&amp;qid=1683453949&amp;sprefix=canson%2Bartist%2Bseries%2Bwatercolor%2Bpad%2Caps%2C171&amp;sr=8-1&amp;th=1">Canson Artist Series Watercolor Pad</a>
+                            <p>Sketchbook for watercolor</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Marker-Sketchbook-Ohuhu-%C3%9711-7-Large/dp/B0916YJZH3/ref=sr_1_13?crid=79T1TO5XC43C&amp;keywords=Ohuhu+marker+sketchbooks&amp;qid=1683453998&amp;sprefix=ohuhu+marker+sketchbooks%2Caps%2C174&amp;sr=8-13">Ohuhu marker sketchbooks</a>
+                            <p>Sketchbook for markers</p>
+                        </li>
+                        <li>
+                            <a href="https://www.amazon.com/Strathmore-412-9-Toned-Sketch-Sheets/dp/B008D2TU76/ref=sr_1_2?crid=TR41RB2SROTD&amp;keywords=Strathmore%2B400%2BSeries%2BToned%2BTan%2BPad&amp;qid=1683454070&amp;sprefix=strathmore%2B400%2Bseries%2Btoned%2Btan%2Bpad%2Caps%2C162&amp;sr=8-2&amp;th=1">Strathmore 400 Series Toned Tan Pad</a>
+                            <p>Sketchbook  that will help you master values</p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal4">
+                    <div class="modal-title">
+                        <img src="images/brush_icon.png" alt="pencil icon">
+                        <h2>Painting tools</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <p>Paint Brushes:</p>
+                            <a href="https://www.amazon.com/ARTIFY-Enhanced-Synthetic-Palette-Watercolor/dp/B08DV1XT1Q/ref=sr_1_1?crid=2VFGGDRYCUCHK&amp;keywords=Conda%2B24%2BPiece%2BPaint%2BBrush%2BSet%2Bwith%2BStorage%2BCase%2C%2BProfessional%2BBrushes%2Bfor%2BAcrylic%2C%2BWatercolor%2C%2BOil%2C%2BGouache%2Band%2BWatercolor%2BPencils%2BPainting%2C%2BPerfect%2Bfor%2BArtists%2Bof%2BAll%2BLevels%2C%2Bwith%2BVarious%2BSizes&amp;qid=1683738338&amp;sprefix=conda%2B24%2Bpiece%2Bpaint%2Bbrush%2Bset%2Bwith%2Bstorage%2Bcase%2C%2Bprofessional%2Bbrushes%2Bfor%2Bacrylic%2C%2Bwatercolor%2C%2Boil%2C%2Bgouache%2Band%2Bwatercolor%2Bpencils%2Bpainting%2C%2Bperfect%2Bfor%2Bartists%2Bof%2Ball%2Blevels%2C%2Bwith%2Bvarious%2Bsizes%2Caps%2C411&amp;sr=8-1&amp;th=1">ARTIFY 24 Pieces Paint Brush Set</a><br>
+                            <a href="https://www.amazon.com/CONDA-Paint-Brushes-Professional-Handle/dp/B07BVPSFP5/ref=sr_1_3?crid=2VFGGDRYCUCHK&amp;keywords=Conda%2B24%2BPiece%2BPaint%2BBrush%2BSet%2Bwith%2BStorage%2BCase%2C%2BProfessional%2BBrushes%2Bfor%2BAcrylic%2C%2BWatercolor%2C%2BOil%2C%2BGouache%2Band%2BWatercolor%2BPencils%2BPainting%2C%2BPerfect%2Bfor%2BArtists%2Bof%2BAll%2BLevels%2C%2Bwith%2BVarious%2BSizes&amp;qid=1683738338&amp;sprefix=conda%2B24%2Bpiece%2Bpaint%2Bbrush%2Bset%2Bwith%2Bstorage%2Bcase%2C%2Bprofessional%2Bbrushes%2Bfor%2Bacrylic%2C%2Bwatercolor%2C%2Boil%2C%2Bgouache%2Band%2Bwatercolor%2Bpencils%2Bpainting%2C%2Bperfect%2Bfor%2Bartists%2Bof%2Ball%2Blevels%2C%2Bwith%2Bvarious%2Bsizes%2Caps%2C411&amp;sr=8-3&amp;th=1">Conda Paint Brushes Set</a><br>
+                            <a href="https://www.amazon.com/Nicpro-Professional-Painting-Brushes-Watercolor/dp/B09NDB2H7D/ref=sr_1_9?crid=2VFGGDRYCUCHK&amp;keywords=Conda+24+Piece+Paint+Brush+Set+with+Storage+Case%2C+Professional+Brushes+for+Acrylic%2C+Watercolor%2C+Oil%2C+Gouache+and+Watercolor+Pencils+Painting%2C+Perfect+for+Artists+of+All+Levels%2C+with+Various+Sizes&amp;qid=1683738338&amp;sprefix=conda+24+piece+paint+brush+set+with+storage+case%2C+professional+brushes+for+acrylic%2C+watercolor%2C+oil%2C+gouache+and+watercolor+pencils+painting%2C+perfect+for+artists+of+all+levels%2C+with+various+sizes%2Caps%2C411&amp;sr=8-9">Nicpro 24 PCS Paint Brush Set</a>
+                        </li>
+                        <li>
+                            <p>Acrylic:</p>
+                            <a href="https://www.amazon.com/s?k=Liquitex+Basics+Acrylic+Paints&amp;crid=3QGKRWW3SKBNP&amp;sprefix=liquitex+basics+acrylic+paints%2Caps%2C331&amp;ref=nb_sb_noss_1">Liquitex Basics Acrylic Paints</a><br>
+                            <a href="https://www.amazon.com/s?k=FolkArt+Acrylic+Paint+Set+%282-Ounce%29%2C+PROMOFAI+Colors+I+%2818+Colors%29&amp;ascsubtag=2577374%7Cnd9e3019b003f46e9b9f2210e8c97966515%7CB00ATJSDHE&linkCode=gs3&amp;tag=dotdash21-21">FolkArt Acrylic Paint Set</a><br>
+                            <a href="https://www.amazon.com/s?k=M.+Graham+Acrylic+Paint&amp;crid=226LF1C63F2XA&amp;sprefix=m.+graham+acrylic+paint%2Caps%2C184&amp;ref=nb_sb_noss_1">M. Graham Acrylic Paint</a><br>
+                            <a href="https://www.amazon.com/s?k=Golden+Artist+Heavy+Body+Acrylic+Paint&amp;crid=273ZVQOW9GG0M&amp;sprefix=golden+artist+heavy+body+acrylic+paint%2Caps%2C195&amp;ref=nb_sb_noss_1">Golden Artist Heavy Body Acrylic Paint</a><br>
+                            <a href="https://www.amazon.com/s?k=Winsor+%26+Newton+Professional+Acrylic+Paints+and+Sets&amp;crid=1411NOMRD8PHW&amp;sprefix=winsor+%26+newton+professional+acrylic+paints+and+sets%2Caps%2C189&amp;ref=nb_sb_noss_1">Winsor & Newton Professional Acrylic Paints and Sets</a>
+                        </li>
+                        <li>
+                            <p>Palettes:</p>
+                            <a href="https://www.amazon.com/Acrylic-Transparent-Non-Stick-Protective-Painting/dp/B087JYVR9H/ref=sr_1_1?keywords=painting+palette&amp;qid=1683475008&amp;sprefix=painting+pal%2Caps%2C194&amp;sr=8-1">Transparent Non-Stick Oil Paint Palette</a><br>
+                            <a href="https://www.amazon.com/U-S-Art-Supply-Oval-Shaped-Painting/dp/B08PW591ZT/ref=sr_1_38?crid=2KC2CQ58PXDJI&amp;keywords=painting+palette&amp;qid=1683738681&amp;sprefix=painting+palette%2Caps%2C185&amp;sr=8-38">Wooden Oval-Shaped Painting Palette</a><br>
+                            <a href="https://www.amazon.com/Plastic-Palettes-Watercolor-Palette-Painting/dp/B0BV1MLQXJ/ref=sr_1_21?crid=2KC2CQ58PXDJI&amp;keywords=painting+palette&amp;qid=1683738681&amp;sprefix=painting+palette%2Caps%2C185&amp;sr=8-21">Watercolor Palette Painting Tray</a><br>
+                            <a href="https://www.amazon.com/MEEDEN-Ceramic-Porcelain-Watercolor-Painting/dp/B09FTFN6YJ/ref=sr_1_49?crid=2KC2CQ58PXDJI&amp;keywords=painting+palette&amp;qid=1683738681&amp;sprefix=painting+palette%2Caps%2C185&amp;sr=8-49">Square Porcelain Watercolor Palette</a>
+                        </li>
+                        <li>
+                            <p>Palette Knife</p>
+                            <a href="https://www.amazon.com/Luckycivia-Palette-Different-Flexible-Painting/dp/B07RQZS2DS/ref=sr_1_8?crid=E7HR75GEUYTI&amp;keywords=painting+Palette+Knife&amp;qid=1683475070&amp;sprefix=painting+palette+knife%2Caps%2C186&amp;sr=8-8">Luckycivia 6 Set Palette Knives Set</a><br>
+                            <a href="https://www.amazon.com/Liquitex-Professional-Freestyle-Traditional-6-Piece/dp/B007N9C4M8/ref=sr_1_7?crid=2SCSSCU3Z029T&amp;keywords=painting%2BPalette%2BKnife&amp;qid=1683738964&amp;sprefix=painting%2Bpalette%2Bknife%2Caps%2C192&amp;sr=8-7&amp;th=1">Liquitex Professional Freestyle Traditional Knives 6-Piece Set</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal5">
+                    <div class="modal-title">
+                        <h2>Xencelabs Pen Tablet Medium Bundle</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 10.3 x 5.8 inch</p>
+                            <p><b>Screen resolution:</b> NA</p>
+                            <p><b>Pen pressure sensitivity:</b> 8,192</p>
+                            <p><b>Connections:</b> USB-C to USB-A</p>
+                            <p><b>OS:</b> Linux</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Fantastic build quality</p>
+                            <p> + Lovely drawing experience</p>
+                            <p> + Accessories included</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - Requires external display</p>
+                            <a class="shop-button" href="https://www.amazon.com/XENCELABS-Wireless-Battery-Free-Pressure-Sensitivity/dp/B08VNRC69B?th=1">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal6">
+                    <div class="modal-title">
+                        <h2>iPad Pro 12.9-inch</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 10.32 x 7.74 inch</p>
+                            <p><b>Screen resolution:</b> 2,732 x 2,048</p>
+                            <p><b>Pen pressure sensitivity:</b> Not specified</p>
+                            <p><b>Connections:</b> Thunderbolt 4, Bluetooth, Wi-Fi</p>
+                            <p><b>OS:</b> iPadOS 16</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Unbeatable processing power</p>
+                            <p> + Apple Pencil 2 support</p>
+                            <p> + New ultra-powerful display</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - Very pricey for a drawing tablet</p>
+                            <a class="shop-button" href="https://www.amazon.com/Apple-12-9-inch-iPad-Pro-Wi-Fi-512GB/dp/B0BJLCG2X5/ref=sr_1_3?crid=11XP3WPZDB4ZC&amp;keywords=iPad%2BPro%2B12.9-inch%2B(M2%2C%2B2022)&amp;qid=1683378524&amp;sprefix=ipad%2Bpro%2B12.9-inch%2Bm2%2C%2B2022%2B%2Caps%2C183&amp;sr=8-3&amp;th=1">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal7">
+                    <div class="modal-title">
+                        <h2>Wacom Cintiq 22</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 19.5 x 11.5 inch</p>
+                            <p><b>Screen resolution:</b> 1,920 x 1,080</p>
+                            <p><b>Pen pressure sensitivity:</b> 8,192 levels</p>
+                            <p><b>Connections:</b> HDMI, USB 2.0</p>
+                            <p><b>OS:</b> Windows</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Excellent pressure sensitivity</p>
+                            <p> + Fantastic price</p>
+                            <p> + Included wires could be longer</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - Low screen res for the size</p>
+                            <p> - No built-in ExpressKeys</p>
+                            <a class="shop-button" href="https://www.amazon.com/Wacom-21-5-Inch-Sensitive-Recognition-Compatible/dp/B07TR7YQ8Y/ref=sr_1_3?crid=3F5QVT9O6V0NC&amp;keywords=Wacom%2BCintiq%2B22&amp;qid=1683378759&amp;sprefix=wacom%2Bcintiq%2B22%2Caps%2C264&amp;sr=8-3&amp;th=1">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal8">
+                    <div class="modal-title">
+                        <h2>XP-Pen Artist 16</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 13.42 x 7.55 inch</p>
+                            <p><b>Screen resolution:</b> 1920 x 1080 (full HD)</p>
+                            <p><b>Pen pressure sensitivity:</b> 8,192 levels</p>
+                            <p><b>Connections:</b> USB-C</p>
+                            <p><b>OS:</b> Linux, Windows</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Superb, updated stylus</p>
+                            <p> + Broad compatibility</p>
+                            <p> + Includes shortcut keys controller</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - USB-C cable not included</p>
+                            <p> - No stand included</p>
+                            <a class="shop-button" href="https://www.amazon.com/XP-PEN-Drawing-Display-Laminated-Graphics/dp/B0B42LD5LJ/ref=sr_1_2?crid=1AZDOKYJQAST&amp;keywords=XP-Pen+Artist+16+%282nd+gen%29&amp;qid=1683378900&amp;sprefix=xp-pen+artist+16+2nd+gen+%2Caps%2C190&amp;sr=8-2">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal9">
+                    <div class="modal-title">
+                        <h2>Apple iPad Air</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 9.74 x 7 inch</p>
+                            <p><b>Screen resolution:</b> 2,350 x 1,640</p>
+                            <p><b>Pen pressure sensitivity:</b> Not specified</p>
+                            <p><b>Connections:</b> USB-C, Wi-Fi, Bluetooth</p>
+                            <p><b>OS:</b> iPadOS 15.4</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + M1 chip power</p>
+                            <p> + Exceptional screen quality</p>
+                            <p> + Cheaper alternative to the Pro</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - Screen tops out at 60Hz</p>
+                            <p> - No Thunderbolt 4</p>
+                            <a class="shop-button" href="https://www.amazon.com/Early-Apple-Wi-Fi-Space-Renewed/dp/B0B493Q7P5/ref=sr_1_3?crid=7SJIJA57C67B&amp;keywords=Apple%2BiPad%2BAir%2B(5th%2BGen%2C%2B2022)&amp;qid=1683379158&amp;sprefix=apple%2Bipad%2Bair%2B5th%2Bgen%2C%2B2022%2B%2Caps%2C221&amp;sr=8-3&amp;th=1">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal10">
+                    <div class="modal-title">
+                        <h2>Huion Inspiroy Dial 2</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 10.5 x 7 inch</p>
+                            <p><b>Screen resolution:</b> NA</p>
+                            <p><b>Pen pressure sensitivity:</b> 8,192</p>
+                            <p><b>Connections:</b> USB-C, Bluetooth</p>
+                            <p><b>OS:</b> Mac, Windows, Linux & Android</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Unique dial tool</p>
+                            <p> + Large drawing area</p>
+                            <p> + Great value for money</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - Some reported software issues</p>
+                            <p> - Wheel can loosen over time</p>
+                            <a class="shop-button" href="https://www.amazon.com/HUION-Inspiroy-Bluetooth-Battery-Free-Compatible/dp/B0B1V1JBNX/ref=sr_1_3?crid=1XR604HKKH1S4&amp;keywords=Huion+Inspiroy+Dial+2&amp;qid=1683379216&amp;sprefix=huion+inspiroy+dial+2%2Caps%2C181&amp;sr=8-3">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal11">
+                    <div class="modal-title">
+                        <h2>Microsoft Surface Pro 8</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 11.25 x 7.5 inch</p>
+                            <p><b>Screen resolution:</b> 3000 x 2000</p>
+                            <p><b>Pen pressure sensitivity:</b> 4,096 levels</p>
+                            <p><b>Connections:</b> Wi-Fi, Bluetooth, USB, USB-C</p>
+                            <p><b>OS:</b> Windows 10 Pro</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Runs Windows 11</p>
+                            <p> + Superb and responsive display</p>
+                            <p> + Includes inbuilt kickstand</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - Stylus costs extra</p>
+                            <p> - And it starts at $999.99</p>
+                            <a class="shop-button" href="https://www.amazon.com/Microsoft-Surface-Pro-8-13-Touchscreen/dp/B09DKHYLSH/ref=sr_1_1?crid=23VKN0WWG0MSK&amp;keywords=Microsoft+Surface+Pro+8&amp;qid=1683379361&amp;sprefix=microsoft+surface+pro+8%2Caps%2C189&amp;sr=8-1">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal12">
+                    <div class="modal-title">
+                        <h2>XP-Pen Deco MW</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 8 x 5 inch</p>
+                            <p><b>Screen resolution:</b> NA</p>
+                            <p><b>Pen pressure sensitivity:</b> 8,192 levels</p>
+                            <p><b>Connections:</b> USB, Bluetooth</p>
+                            <p><b>OS:</b> Windows or macOS</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Great choice for beginners</p>
+                            <p> + Optional wireless connection</p>
+                            <p> + Great colour options</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - XP-Pen software isn't the most intuitive or customisable</p>
+                            <p> - Bluetooth connection can be tempermental</p>
+                            <a class="shop-button" href="https://www.amazon.com/XP-PEN-Computer-Graphic-Battery-Free-Protector/dp/B0BB6C6ZZW/ref=sr_1_2?crid=1OAJ6O4MZ1KCB&amp;keywords=XP-Pen+Deco+MW&amp;qid=1683379476&amp;sprefix=xp-pen+deco+mw%2Caps%2C218&amp;sr=8-2">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal13">
+                    <div class="modal-title">
+                        <h2>Wacom Intuos Pro</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 12.1 x 8.4 inch</p>
+                            <p><b>Screen resolution:</b> NA</p>
+                            <p><b>Pen pressure sensitivity:</b> 8,192 levels</p>
+                            <p><b>Connections:</b> USB, Bluetooth</p>
+                            <p><b>OS:</b> Windows or macOS</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Great pen sensitivity</p>
+                            <p> + Fluid drawing</p>
+                            <p> + Wired or wireless connection</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - Drawing area could be larger</p>
+                            <p> - Battery life isn't great when wireless</p>
+                            <a class="shop-button" href="https://www.amazon.com/Wacom-Digital-Graphic-Drawing-KP301E00DZ/dp/B08PZV9LJJ/ref=sr_1_6?crid=3G505975NHARC&amp;keywords=Wacom+Intuos+Pro+%28large%29&amp;qid=1683379604&amp;sprefix=wacom+intuos+pro+large+%2Caps%2C183&amp;sr=8-6">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal14">
+                    <div class="modal-title">
+                        <h2>Huion H430P</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 4.8 x 3 inch</p>
+                            <p><b>Screen resolution:</b> NA</p>
+                            <p><b>Pen pressure sensitivity:</b> 4,096 levels</p>
+                            <p><b>Connections:</b> USB</p>
+                            <p><b>OS:</b> Windows or macOS</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Brilliant starter tablet</p>
+                            <p> + Low cost</p>
+                            <p> + Easy to operate</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - Four shortcut keys</p>
+                            <p> - Drawing area small for some</p>
+                            <a class="shop-button" href="https://www.amazon.com/Inspiroy-H430P-Graphic-Drawing-Battery-Free/dp/B078GZFY1C/ref=sr_1_3?crid=3PMDQHHRPCS1Y&amp;keywords=Huion+H430P&amp;qid=1684066086&amp;sprefix=huion+h430p%2Caps%2C214&amp;sr=8-3">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal15">
+                    <div class="modal-title">
+                        <h2>Huion Kamvas 16</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 13.5 x 7.6 inch</p>
+                            <p><b>Screen resolution:</b> 1920 x 1080 (full HD)</p>
+                            <p><b>Pen pressure sensitivity:</b> 8,192 levels</p>
+                            <p><b>Connections:</b> USB-C</p>
+                            <p><b>OS:</b> Windows, Mac, Android, Linux</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Laminated textured screen</p>
+                            <p> + Great pen technology</p>
+                            <p> + Excellent drawing experience</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - Could be brighter</p>
+                            <p> - Stand sold separately</p>
+                            <a class="shop-button" href="https://www.amazon.com/HUION-Full-Laminated-Anti-Glare-Battery-Free-Adjustable/dp/B08LYLJH66/ref=sr_1_4?crid=NMLO72MR171B&amp;keywords=Huion+Kamvas+16&amp;qid=1684066976&amp;sprefix=huion+kamvas+16%2Caps%2C604&amp;sr=8-4">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden" id="modal16">
+                    <div class="modal-title">
+                        <h2>Wacom One</h2>
+                    </div>
+                    <ul>
+                        <li>
+                            <h3>Specifications:</h3>
+                            <p><b>Active drawing area:</b> 11.6 x 6.5 inch</p>
+                            <p><b>Screen resolution:</b> 1,920 x 1,080</p>
+                            <p><b>Pen pressure sensitivity:</b> 4,096 levels</p>
+                            <p><b>Connections:</b> USB-C, HDMI</p>
+                            <p><b>OS:</b> Windows, macOS or Android</p>
+                        </li>
+                        <li>
+                            <h3>Pros:</h3>
+                            <p> + Great on the go</p>
+                            <p> + Peerless Wacom quality</p>
+                        </li>
+                        <li>
+                            <h3>Cons:</h3>
+                            <p> - No iPhone compatibility</p>
+                            <p> - Small-ish drawing area</p>
+                            <a class="shop-button" href="https://www.amazon.com/Wacom-Graphics-Animation-Beginners-DTC133W0A/dp/B082LZXQ6B/ref=sr_1_3?crid=ZZON8TSMG01W&amp;keywords=Wacom+One&amp;qid=1684067479&amp;sprefix=wacom+one%2Caps%2C368&amp;sr=8-3">Shop now</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        </main>
+        <footer>
+            <ul>
+                <li>Andronache Bianca</li>
+                <li>Ciocea Mihaela-Diana</li>
+            </ul>
+        </footer>
+    </div>
+</body>
+</html>

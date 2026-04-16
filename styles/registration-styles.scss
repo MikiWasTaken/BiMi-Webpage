@@ -1,0 +1,276 @@
+/* variables */
+$font-stack: Helvetica, sans-serif;
+$primary-color: #333;
+$secondary-color: #1c1c1d;
+$white: #fff;
+$pink: #EFC3F5; 
+$dark-blue: #223243; 
+$dark-grey: rgba(255, 255, 255, 0.324);
+$red: #D62839;
+/* variables */
+
+
+@mixin setBorder($color: $pink)
+{
+    border: 1px solid $color;
+}
+
+
+@mixin font($font-size: 3em, $font-weight: normal, $letter-spacing: normal, $color: $black)
+{
+    font-size: $font-size;
+    font-weight: $font-weight;
+    letter-spacing: $letter-spacing;
+    color: $color;
+}
+
+@mixin flexProperties($align-items: center, $justify, $direction: row)
+{
+    display: flex;
+    align-items: $align-items;
+    justify-content: $justify;
+    flex-direction: $direction;
+}
+
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: $font-stack;
+}
+
+
+@keyframes fadeIn
+{
+    0%
+    {
+        opacity: 0;
+        transform: translateX(-50%);
+    }
+
+    100%
+    {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+body
+{
+    @include flexProperties($justify: center);
+    height: 100vh;
+    background: $dark-blue;
+}
+
+h2
+{
+    position: relative;
+    @include font($font-weight: 500, $color: $white);
+    text-align: center;
+}
+
+span
+{
+    @include font($font-size: 1.3em, $font-weight: 300, $color: $dark-grey);
+    position: absolute;
+    left: 0;
+    padding: 16px 0px 0px 0px;
+    margin-left: 60px;
+
+    transition: 0.5s ease;
+    pointer-events: none;
+}
+
+input
+{
+    @include setBorder($color: rgba(0, 0, 0, 0.1));
+    @include font($font-size: 1.3em, $font-weight: 300, $color: $white);
+    width: 100%;
+    padding: 15px 10px 16px 59px;
+    background: $dark-blue;
+    border-radius: 30px;
+    transition: 0.5s;
+    outline: none;
+}
+
+input[type="submit"]
+{
+    @include font($font-size: 1.3em, $font-weight: 500, $color: $dark-blue);
+    padding: 14px 0;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, 0.1),
+                5px 5px 15px rgba(0, 0, 0, 0.35),
+                inset -5px -5px 15px rgba(255, 255, 255, 0.1),
+                inset 5px 5px 15px rgba(0, 0, 0, 0.35);
+    background: $pink;
+    cursor: pointer;
+}
+
+.signUpContainer
+{
+    padding: 35px 10px;
+    border-radius: 25px;
+    background-color: $dark-grey;
+}
+
+.form
+{
+    @include flexProperties($justify: space-between, $direction: column);
+    padding: 30px 5px;
+}
+
+.inputBox
+{
+    position: relative;
+    width: 100%;
+    margin: 10px;
+
+    input:focus~span, input:valid~span
+    {
+        @include setBorder();
+        @include font($font-size: 0.6em, $letter-spacing: 0.1em, $font-weight: 300, $color: $pink);
+        transform: translateX(-25px) translateY(-7px);
+        padding: 0 8px;
+        border-radius: 10px;
+        background: $dark-blue;
+
+        transition: 0.5s;
+    }
+}
+
+.fa-solid, .fa-regular
+{
+    position: absolute;
+    left: 0;
+    margin-top: 20px;
+    padding: 0px 10px 0px 20px;
+    color: $pink;
+    font-size: 1.2em;
+    border-right: 1px solid $pink;
+}
+
+
+
+.inputError
+{
+    @include setBorder($color: $red);
+    @include font($font-size: 0.6em, $font-weight: 400, $color: $red, $letter-spacing: 0.1em);
+    position: absolute;
+    padding: 0 8px;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-bottom: 50px;
+    background: $dark-blue;
+    opacity: 0;
+    transition: opacity 1s, transform 0.5s;
+}
+
+.show
+{
+    opacity: 1;
+    transform: translateX(25px);
+}
+
+.hide
+{
+    opacity: 0;
+    transform: translateX(25px);
+}
+
+p
+{
+    @include font($font-size: 1em, $font-weight: 300, $color: rgba(255, 255, 255, 0.5));
+    text-align: center;
+    bottom: 0;
+    cursor: pointer;
+}
+
+.signUpContainer a
+{
+    font-weight: 500;
+}
+
+
+/*telefon landscape*/
+@media screen and (orientation:landscape)
+{
+    body
+    {
+        height: 100vw;
+        padding: 50px;
+    }
+
+    .signUpContainer
+    {
+        height: 80vw;
+    }
+}
+
+
+
+/* tableta portrait */
+@media only screen and (min-width: 500px) and (orientation: portrait)
+{
+    body
+    {
+        height: 100vh;
+    }
+
+    h2
+    {
+        font-size: 3rem;
+    }
+
+    .signUpContainer
+    {
+        width: 50vh;
+        height: auto;
+    }
+}
+
+
+/* tableta landscape */
+@media only screen and (min-width: 800px) and (orientation: landscape)
+{
+    body
+    {
+        height: 100vh;
+    }
+
+    h2
+    {
+        font-size: 3rem;
+    }
+
+    .signUpContainer
+    {
+        height: auto;
+        width: 50vw;
+    }
+
+}
+
+/* pc */
+@media only screen and (min-width: 1300px)
+{
+    body
+    {
+        height: 100vh;
+        width: 100vw;
+    }
+
+    h2
+    {
+        font-size: 3rem;
+    }
+
+    .signUpContainer
+    {
+        height: auto;
+        width: 30vw;
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+
+}

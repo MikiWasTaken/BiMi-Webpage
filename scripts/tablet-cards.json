@@ -1,0 +1,75 @@
+{
+    "cards": [
+        {
+            "image": "XencelabsPenTablet.jpg",
+            "title": "Xencelabs Pen Tablet Medium Bundle",
+            "content": "The best pen tablet comes with some excellent accessories"
+        },
+
+        {
+            "image": "ipad-pro.jpg",
+            "title": "iPad Pro 12.9-inch",
+            "content": "An incredible drawing tablet with an impressive amount of power"
+        },
+
+        {
+            "image": "WacomCintiq22.jpg",
+            "title": "Wacom Cintiq 22",
+            "content": "The best drawing tablet for students"
+        },
+
+        {
+            "image": "XP-PenArtist16.jpg",
+            "title": "XP-Pen Artist 16",
+            "content": "A premium tablet experience at a budget price"
+        },
+
+        {
+            "image": "Apple-iPad-Air.png",
+            "title": "Apple iPad Air",
+            "content": "One of the most powerful drawing tablets with a screen"
+        },
+
+        {
+            "image": "HuionInspiroyDial2.jpg",
+            "title": "Huion Inspiroy Dial 2",
+            "content": "One of the best digital art tablets with a unique feature"
+        },
+
+        {
+            "image": "MicrosoftSurfacePro8.jpg",
+            "title": "Microsoft Surface Pro 8",
+            "content": "A much-needed refresh in the Microsoft range"
+        },
+
+        {
+            "image": "XP-PenDecoMW.jpg",
+            "title": "XP-Pen Deco MW",
+            "content": "An amazing yet affordable graphics tablet"
+        },
+
+        {
+            "image": "WacomIntuosProL.jpg",
+            "title": "Wacom Intuos Pro",
+            "content": "The best tablet for graphic design"
+        },
+
+        {
+            "image": "HuionH430P.jpeg",
+            "title": "Huion H430P",
+            "content": "Get started with this low-cost but very usable mini drawing tablet"
+        },
+
+        {
+            "image": "HuionKamvas16.jpg",
+            "title": "Huion Kamvas 16",
+            "content": "An updated version of Huion's popular medium-sized tablet"
+        },
+
+        {
+            "image": "WacomOne.jpg",
+            "title": "Wacom One",
+            "content": "Wacom's most affordable release"
+        }
+    ]
+}

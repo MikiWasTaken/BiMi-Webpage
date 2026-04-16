@@ -1,0 +1,87 @@
+$primary-color: #333;
+$secondary-color: #1c1c1d;
+$white: #fff;
+
+@mixin dim-pos($width, $height, $position: static){
+    width: $width;
+    height: $height;
+    position: $position;
+}
+
+@mixin font-marg($size, $margin){
+    font-size: $size;
+    margin-top: $margin;
+}
+
+.card{
+    @include dim-pos($width: 260px, $height: 325px);
+    background-color: $white;
+    border-radius: 30px;
+    padding: 10px;
+    padding-bottom: 15px;
+
+    .imgContainer{
+        @include dim-pos($width: 100%, $height: 180px, $position: relative);
+        overflow: hidden;
+        border-radius: 15px;
+
+        img{
+            @include dim-pos($width: 100%, $height: auto, $position: absolute);
+            top: 0%;
+
+        }
+    }
+
+
+    .myTitle{
+        font-size: 1.1em;
+        padding: 15px 0 20px 5px;
+    }
+
+    .content{
+        @include font-marg($size: 0.8em, $margin: -15px);
+        padding-left: 5px;
+    }
+
+    .info{
+        @include font-marg($size: 1em, $margin: 15px);
+        position: absolute;
+        padding: 10px 0 0 6px;
+    }
+
+    button{
+        @include font-marg($size: 0.9em, $margin: 15px);
+        margin-left: 160px;
+        padding: 10px;
+        background-color: $primary-color;
+        border: 0px;
+        color: $white;
+        border-radius: 20px;
+
+        &:hover{
+            background-color: $secondary-color;
+        }
+    }
+
+}
+
+
+@media screen and (orientation:landscape)
+{
+    .card
+    {
+        @include dim-pos($width: 230px, $height: 295px);
+
+        .imgContainer{
+            height: 140px;
+        }
+
+        button{
+            margin-top: 20px;
+            margin-left: 140px;
+        }
+    }
+
+}
+
+
